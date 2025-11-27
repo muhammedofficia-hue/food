@@ -1,0 +1,358 @@
+*{
+    margin: 0;
+}
+.body{
+    background-color: rgb(255, 20, 79);
+    padding-bottom: 60px;
+}
+
+.header{
+    width: 90%;
+    margin-top: 25px;
+    margin-left: 50px;
+    background-color: rgb(26, 25, 25);
+    position: fixed;
+    display: flex;
+    height: 40px;
+    text-align: center;
+    border-radius: 20px;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    z-index: 3;
+}
+
+.logo{
+    height: 40px;
+} 
+
+.nav ul{
+    padding-right: 30px;
+    display: flex;
+    list-style: none;
+    font-family: fantasy;
+    gap: 40px;
+    color: aliceblue;
+}
+
+
+.link-1{
+    color: white;
+    text-decoration: none;
+    border: 2px solid rgb(255, 20, 79);
+    text-align: center;
+    padding: 9px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+    border-radius: 20px;
+}
+
+.link-2{
+    color: white;
+    text-decoration: none;
+    background-color: rgb(255, 20, 79);
+    padding: 5px;
+    border-radius: 15px;
+}
+
+.background-image{
+    width: 100%;
+    padding-top: 50px;
+    overflow: hidden;
+}
+
+.i{
+    color: white;
+    font-family: roc-grotesk-compressed, sans-serif;
+    font-size: 83px;
+    text-shadow: 2px 2px 4px cornsilk;
+
+   
+}
+
+#img-4{
+    /* margin-top: 500px; */
+    position: absolute;
+    top: 100px;
+}
+.imag-1{
+    background-image: url("./pexels-ella-olsson-572949-1640772.jpg");
+    height: 400px;
+    object-fit: cover;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+    margin-right: 20px;
+    margin-left: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.imag-1-class{
+    width: 100%;
+    display: flex;
+    margin-top: 30px;
+    justify-content: space-evenly;
+
+}
+
+.imag-2{
+    overflow: hidden;
+    width: 310px;
+    background-image: url("./pexels-3d-render-1058120333-34850987.jpg");
+    height: 350px;
+    border-radius: 15px;
+    object-fit: cover;
+    background-size: cover;
+    transition: transform 0.4s ease;
+}
+
+.imag-2:hover{
+    transform: scale(1.1);
+}
+
+.h2{
+    color: white;
+    margin-top: 80px;
+    font-family: Verdana;
+    text-align: center;
+    font-size: xx-large;
+}
+
+.p{
+    color: white;
+    text-align: center;
+    font-size: 22px;
+    padding-bottom: 30px;
+}
+
+.btn{
+    text-decoration: none;
+    text-align: center;
+    margin-left: 90px;
+    color: white;
+    background-color: black;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.imag-3{
+    overflow: hidden;
+    width: 310px;
+    background-image: url("./pexels-3d-render-1058120333-34850987.jpg");
+    height: 350px;
+    border-radius: 15px;
+    object-fit: cover;
+    background-size: cover;
+    transition: transform 0.4s ease;
+}
+
+.h2-2{
+    color: white;
+    text-align: center;
+    margin-top: 90px;
+    font-size: xx-large;
+    font-family: Verdana;
+}
+
+.p-2{
+    color: white;
+    text-align: center;
+    font-size: 22px;
+    padding-bottom: 30px;
+}
+
+.imag-3:hover{
+    transform: scale(1.1);
+}
+
+.btn-2{
+    text-decoration: none;
+    text-align: center;
+    margin-left: 100px;
+    color: white;
+    background-color: black;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+/* .food-manu{
+} */
+
+.color{
+    background-color: antiquewhite;
+    height: 350px;
+}
+
+.imag-4{
+    width: 380px;
+    height: 350px; 
+    background-image: url("./pexels-maria-marghareta-wibisono-3105546-5735836.jpg");
+    border-radius: 999px;
+    margin-left: 410px;
+    margin-bottom: -380px;
+    background-size: cover;
+    object-fit: cover;
+}
+.h2-3{
+    padding-top: 100px;
+    padding-left: 50px;
+    font-weight: bold;
+    font-family: verdana;
+    font-size: 40px;
+    color: rgb(3, 41, 3);
+    padding-bottom: 30px;
+}
+
+.btn-3{
+    color: white;
+    text-decoration: none;
+    margin-left: 110px;
+    background-color: rgb(255, 20, 79);
+    padding: 15px;
+    border-radius: 35px;
+    border: 30px;
+}
+
+.Serch-container{
+    justify-content: center;
+    align-items: center;
+    background-color: #202020;
+    height: 350px;
+}
+
+
+
+.serching-hading{
+    color: white;
+    margin-left: 90px;
+    padding-top: 40px;
+    font-size: 56px;
+}
+
+.serch{
+    display: flex;
+    margin-top: 90px;
+}
+
+.serch-input{
+    display: flex;
+    padding: 10px 56px ;
+    font-size: 16px;
+    border-radius: 10px 0 0 10px;
+    border:  1px solid #ccc;
+    margin-left: 20px;
+    outline: none;
+    width: 220px;
+    margin-left: 90px;
+}
+
+.serch-btn{
+    display: flex;
+    padding: 8px 14px;
+    font-size: 16px;
+    background-color: #ff2327;
+    color: #fff;
+    border: none;
+    border-radius: 0 10px 10px 0;
+    border: 1px solid #ccc;
+}
+
+.serch-btn:hover{
+    background-color: #f16abd;
+}
+
+.serch-link{
+    text-decoration: none;
+    border-radius: 15px;
+    padding: 10px;
+    padding-left: 40px;
+    padding-right: 40px;
+    text-align: center;
+    background-color: #ff3239;
+    color: white;
+    margin-left: 850px;
+}
+
+.video{
+    background-color: rgb(255, 20, 79);
+    
+}
+
+.food-video{
+    width: 100%;
+    padding: 40px;
+    border-radius:50px;
+    margin-bottom: 40px;
+    box-sizing: border-box;
+}
+
+.image-typ{
+    display: flex;
+    color: #ffffff;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px ;
+    font-size: 33px;
+    text-shadow: 1px 1px 5px rgb(0, 0, 0);
+}
+
+.footer{
+    background-color: #202020;
+    height: 450px;
+}
+
+.log-1{
+    background-image: url("./www.phocafe.co.uk_.png");
+    height: 200px;
+    background-repeat: no-repeat;
+}
+
+.ABOUT-display{
+    display: flex;
+    padding-top:60PX;
+    padding-left: 220px;
+    gap: 50px;
+    font-family: sans-serif;
+    font-size: small;
+    font-size: 15px;
+    color: #fffefe;
+}
+
+.p-5{
+    display: flex;
+    font-size: small;
+    padding-bottom: 90px;
+}
+.p-font{
+    color: #ffffff;
+    padding-top: 10px;
+    padding-left: 220px;
+}
+
+.p-font-2{
+    color: #ffffff;
+    padding-top: 10px;
+    padding-left: 110px;
+}
+
+.p-font-3{
+     color: #ffffff;
+    padding-top: 10px;
+    padding-left: 99PX;
+}
+
+.h1-font{
+    padding-top: 5px;
+    font-size: xx-large;
+    color: #ffffff;
+    padding-left: 78px;
+}
+
+.ert{
+    padding-left: 250PX;
+    justify-content: space-evenly;
+    font-size: 13PX;
+    color: #ffffff;
+    display: flex;
+}
